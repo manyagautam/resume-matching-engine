@@ -6,12 +6,12 @@ A 60-minute implementation that matches 10 resume datasets against 3 job descrip
 
 ## Features
 
-- ✅ Skill normalization with alias mapping
-- ✅ Deduplication of canonical skills
-- ✅ TF-IDF vector computation for resumes
-- ✅ Binary vectorization for job descriptions
-- ✅ Cosine similarity ranking
-- ✅ Top-3 candidate matching per job role
+- Skill normalization with alias mapping
+- Deduplication of canonical skills
+- TF-IDF vector computation for resumes
+- Binary vectorization for job descriptions
+- Cosine similarity ranking
+- Top-3 candidate matching per job role
 
 ## Project Structure
 
@@ -118,12 +118,12 @@ Pre-defined mapping with 50+ aliases covering:
 - Design (UI/UX, Figma)
 
 ### Rules Enforced
-✅ **Allowed:**
+**Allowed:**
 - Redob AI
 - Standard libraries
 - Internet browsing for docs
 
-❌ **Not Allowed:**
+**Not Allowed:**
 - External libraries (numpy, pandas, sklearn)
 - Other AI tools
 - Solution sharing
@@ -141,7 +141,6 @@ Pre-defined mapping with 50+ aliases covering:
 ## Technologies
 
 - **Language:** Python 3
-- **Libraries:** math (only standard library)
 - **Algorithm:** TF-IDF + Cosine Similarity
 - **Time Limit:** 60 minutes
 
@@ -156,5 +155,3 @@ This solution:
 
 ---
 
-**Submission:** Google Form + GitHub Link
-**Deadline:** 60 minutes from start
